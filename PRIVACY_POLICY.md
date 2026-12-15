@@ -2,7 +2,7 @@
 
 **Effective Date:** December 15, 2026  
 **Developer:** Vaibhav Singh  
-**Contact:** vaibhavsingh777@gmail.com  
+**Contact:** tripmind21@gmail.com  
 
 ## Overview
 Color Rush 3D ("the App") is an offline 3D arcade mobile game. Your privacy is important to us. This Privacy Policy explains how the App handles information when you use it on your Android device.
@@ -29,4 +29,4 @@ If future updates add new features (such as cloud saves, analytics, or advertise
 
 ## Contact Us
 If you have any questions or suggestions about this Privacy Policy, please contact us at:  
-**Email:** vaibhavsingh777@gmail.com
+**Email:** tripmind21@gmail.com
